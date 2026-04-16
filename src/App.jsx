@@ -1,6 +1,6 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
-import Navbar from "./components/Navbar";
+import Navbar from "./components/NavBar";
 
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -8,9 +8,9 @@ import Contact from "./pages/Contact";
 import Profile from "./pages/Profile";
 import Services from "./pages/Services";
 
-import WebDevelopment from "./pages/services/WebDevelopment";
-import AppDevelopment from "./pages/services/AppDevelopment";
-import UIUXDesign from "./pages/services/UIUXDesign";
+import WebDevelopment from "./Pages/Services/WebDevelopment";
+import AppDevelopment from "./Pages/Services/AppDevelopment";
+import UIUXDesign from "./pages/Services/UIUXDesign";
 
 function App() {
   return (

@@ -5,8 +5,10 @@ body {
 
 .navbar {
   display: flex;
-  gap: 20px;
-  padding: 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 89px;
+  padding: 20px 40px;
   background-color: #222;
 }
 
@@ -24,4 +26,47 @@ body {
 .sub-nav a {
   text-decoration: none;
   color: blue;
+}
+
+.page-content {
+  padding: 40px;
+  max-width: 900px;
+  line-height: 1.8;
+}
+
+.page-content h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.page-content p {
+  font-size: 21px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.sub-nav {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.sub-nav a {
+  text-decoration: none;
+  font-size: 24px;
+}
+.service-content {
+  margin-top: 40px;
+}
+
+.service-content h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.service-content p {
+  font-size: 26px;
+  line-height: 1.8;
+  color: #333;
 }

@@ -1,9 +1,8 @@
-import React from "react";
 import { Link, Outlet } from "react-router-dom";
 
 function Services() {
   return (
-    <div>
+    <div className="page-content">
       <h1>Our Services</h1>
 
       <div className="sub-nav">

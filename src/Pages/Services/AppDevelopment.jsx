@@ -1,5 +1,13 @@
 function AppDevelopment() {
-  return <h2>We create Android and iOS apps</h2>;
+  return (
+    <div className="service-content">
+      <h2>App Development</h2>
+      <p>
+        We create high-performance Android and iOS applications
+        with modern UI and smooth user experience.
+      </p>
+    </div>
+  );
 }
 
 export default AppDevelopment;
